@@ -5,8 +5,8 @@
 CoCut lets you edit video with someone else in real time. Trim a scene while your collaborator adjusts the music. You both see the changes as they happen, and **Undo** only reverses your own edits.
 
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/latest/download/CoCut-windows.zip"><img src="images/download.svg" width="290" alt="Download CoCut for Windows"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; ZIP &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/latest/download/CoCut.exe"><img src="images/download.svg" width="290" alt="Download CoCut for Windows"></a><br>
+  <sub>Windows x64 &nbsp; · &nbsp; Single EXE &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
 </p>
 
 ## From rough cut to final export
@@ -17,12 +17,20 @@ CoCut lets you edit video with someone else in real time. Trim a scene while you
 
 ## Edit together
 
-Both editors need **the same version of CoCut**. Download the latest ZIP on both Windows PCs, extract all files, and open **cocut.exe**.
+Both editors need **the same version of CoCut**. Save **CoCut.exe** in a folder you can write to and open it. No installer is needed.
 
-1. **Share a project** — Open your project and click **Share** in the top bar. Choose whether your friend can edit or only watch. Click **Create & copy link** and send the link privately.
-2. **Receive an invite** — Save your work. Click **Share → Receive**, paste the full `cocut://` link, and select **Join project**.
-3. **Edit live** — Keep CoCut open on both computers. When you’re finished, the host can choose **Stop sharing** to deactivate the link.
+1. **Host** — Save the project. Click **Share**, choose **can edit** or **can only watch**, and select **Remember this project on this PC**. Click **Create & copy link** and send the link privately.
+2. **Guest** — Save your work. Click **Share → Receive**, paste the full invite, select **Remember this invite on this PC**, and click **Join project**.
+3. **Finish for the day** — Save your edits. The host can select **Pause sharing** and close CoCut.
 
-If you see a version warning, update both copies and create a fresh invite.
+### Pick up where you left off
+
+The host opens the same saved project, chooses who can edit, then clicks **Share → Resume sharing**. The guest chooses **Share → Receive → Reconnect**. Keep both computers online during the session.
+
+Anyone with the link can join while the project is being shared. Choose **Stop & revoke link** to retire it permanently.
+
+### Stay up to date
+
+CoCut checks for updates when it opens and while it runs. Save and close your project, return to Home, then choose **Update & restart**. You can also check manually under **Help → About CoCut → Check for updates**.
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
