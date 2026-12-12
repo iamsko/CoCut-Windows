@@ -15,6 +15,8 @@ Open the **Demo project** or drop a video onto Home. In the **Focus** workspace,
 
 Use the workspace picker to switch between **Focus** and **Editing**. Custom layouts remain available. **Agents** opens the permission settings for working with an assistant.
 
+Focus starts with **Smooth (1/8)** playback. Pause for full detail or choose a sharper setting below the preview. The setting only affects playback.
+
 ![The Focus workspace with media at left, preview at right, and the timeline below](images/focus.png)
 
 - **Cut the scene.** Arrange clips across tracks, trim the pauses, and preview the sequence.
