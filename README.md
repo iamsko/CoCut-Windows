@@ -17,10 +17,12 @@ CoCut lets you edit video with someone else in real time. Trim a scene while you
 
 ## Edit together
 
-Download CoCut on both Windows PCs, extract the ZIP, and open **cocut.exe**. For your first session, connect both computers to the same local network.
+Both editors need **the same version of CoCut**. Download the latest ZIP on both Windows PCs, extract all files, and open **cocut.exe**.
 
-1. **Host** — Open a project and choose **Share → Start sharing**. Send the copied invite link privately to your collaborator.
-2. **Guest** — Save any open work, choose **Share**, paste the invite link, and select **Join**.
-3. **Both** — Start editing on the shared timeline. Try trimming a clip on one computer and adjusting the audio on the other.
+1. **Share a project** — Open your project and click **Share** in the top bar. Choose whether your friend can edit or only watch. Click **Create & copy link** and send the link privately.
+2. **Receive an invite** — Save your work. Click **Share → Receive**, paste the full `cocut://` link, and select **Join project**.
+3. **Edit live** — Keep CoCut open on both computers. When you’re finished, the host can choose **Stop sharing** to deactivate the link.
+
+If you see a version warning, update both copies and create a fresh invite.
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
