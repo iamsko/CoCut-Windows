@@ -9,7 +9,13 @@ CoCut lets you edit video with someone else in real time. Trim a scene while you
   <sub>Windows x64 &nbsp; · &nbsp; Single EXE &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
 </p>
 
-## From rough cut to final export
+## Your first edit
+
+Open the **Demo project** or drop a video onto Home. In the **Focus** workspace, choose a clip, move the playhead, and click **Split**. Press **Space** to watch the result. **Undo** takes you back one step.
+
+Use the workspace picker to switch between **Focus** and **Editing**. Custom layouts remain available. **Agents** opens the permission settings for working with an assistant.
+
+![The Focus workspace with media at left, preview at right, and the timeline below](images/focus.png)
 
 - **Cut the scene.** Arrange clips across tracks, trim the pauses, and preview the sequence.
 - **Shape the sound.** Balance dialogue, music, and effects while you watch the edit.
@@ -31,6 +37,6 @@ Anyone with the link can join while the project is being shared. Choose **Stop &
 
 ### Stay up to date
 
-CoCut checks for updates when it opens and while it runs. Save and close your project, return to Home, then choose **Update & restart**. You can also check manually under **Help → About CoCut → Check for updates**.
+CoCut checks at launch and hourly. In Focus, choose **Updates** on Home with your project closed. You can also use **Help → About CoCut → Check for updates**. Save and close your project and finish any exports before restarting.
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
