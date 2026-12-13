@@ -11,17 +11,26 @@ CoCut lets you edit video with someone else in real time. Trim a scene while you
 
 ## Your first edit
 
-Open the **Demo project** or drop a video onto Home. In the **Focus** workspace, choose a clip, move the playhead, and click **Split**. Press **Space** to watch the result. **Undo** takes you back one step.
+Select **Learn → Open demo** to practice on a finished timeline, or drop a video onto Home. In **Focus**, move the playhead to the cut you want and click **Split**. Press **Space** to watch the result. **Undo** takes you back one step.
 
-Use the workspace picker to switch between **Focus** and **Editing**. Custom layouts remain available. **Agents** opens the permission settings for working with an assistant.
-
-Focus starts with **Smooth (1/8)** playback. Pause for full detail or choose a sharper setting below the preview. The setting only affects playback.
+Choose **Find tools** and type what you want to do. Try *subtitles* for captions, *speed* to stretch a clip, or *voiceover* to create narration. You can switch back to **Editing** or your custom layout from the workspace picker.
 
 ![The Focus workspace with media at left, preview at right, and the timeline below](images/focus.png)
 
 - **Cut the scene.** Arrange clips across tracks, trim the pauses, and preview the sequence.
 - **Shape the sound.** Balance dialogue, music, and effects while you watch the edit.
 - **Finish the picture.** Match colors between shots, add titles and captions, then export your video.
+
+<details>
+<summary>Find a project or try the demo</summary>
+
+**Projects** lets you search by name or folder. Pin a project to keep it handy after a restart. **Learn** has four short guides and a practice timeline.
+
+![Learn with a demo timeline and quick guides](images/home.png)
+
+Start with **Smooth (1/8)** below the preview. Pause the video to see fine detail. You can choose a sharper setting in the same menu. Export quality stays the same.
+
+</details>
 
 ## Edit together
 
@@ -39,6 +48,6 @@ Anyone with the link can join while the project is being shared. Choose **Stop &
 
 ### Stay up to date
 
-CoCut checks at launch and hourly. In Focus, choose **Updates** on Home with your project closed. You can also use **Help → About CoCut → Check for updates**. Save and close your project and finish any exports before restarting.
+CoCut checks at launch and hourly. Select **Updates** at the bottom left of Home. You can also use **Help → About CoCut → Check for updates**. Save and close your project and finish any exports before restarting.
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
