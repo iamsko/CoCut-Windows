@@ -46,8 +46,16 @@ The host opens the same saved project, chooses who can edit, then clicks **Share
 
 Anyone with the link can join while the project is being shared. Choose **Stop & revoke link** to retire it permanently.
 
-### Stay up to date
+## Connect an AI agent
 
-CoCut checks at launch and hourly. Select **Updates** at the bottom left of Home. You can also use **Help → About CoCut → Check for updates**. Save and close your project and finish any exports before restarting.
+Open a project and choose **Agents** in the top toolbar. Enable **Let AI agents use this window** only for trusted agents, then select **OK**. Reopen **Agents** and choose **Copy read-only config** to inspect a project or **Copy editor config** to allow changes. Add the entry to your agent's MCP settings and reconnect.
+
+For manual setup, choose **stdio** and use the full path to **CoCut.exe** as the command. Enter **mcp** as the first argument. Add **--read-only** as a separate argument to limit this connection to inspection. Ask the agent to run **project_inspect** and confirm the project name before making edits.
+
+If the agent runs elsewhere, it needs an authorized way to run that command on the editor PC under the same Windows account. For an existing SSH connection, choose **ssh** as the command and pass **-T**, your configured host, the remote CoCut path, **mcp** and **--read-only** as separate arguments. Keep the control port private. It doesn't accept HTTP requests.
+
+## Stay up to date
+
+CoCut checks at launch and hourly. Select **Updates** at the bottom left of Home. You can also use **Help → About CoCut → Check for updates**. Save and close your project, finish any exports and disconnect agents using the same executable before restarting.
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
