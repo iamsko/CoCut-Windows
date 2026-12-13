@@ -1,61 +1,83 @@
-# CoCut
-
-![CoCut · Two editors. One timeline.](images/cocut.svg)
-
-CoCut lets you edit video with someone else in real time. Trim a scene while your collaborator adjusts the music. You both see the changes as they happen, and **Undo** only reverses your own edits.
-
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/latest/download/CoCut.exe"><img src="images/download.svg" width="290" alt="Download CoCut for Windows"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; Single EXE &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/cocut-dark.svg">
+    <img alt="CoCut" src="images/cocut.svg" width="214">
+  </picture>
 </p>
 
-## Your first edit
+<p align="center">Edit video on your own or work on the same timeline with a friend in real time.</p>
 
-Select **Learn → Open demo** to practice on a finished timeline, or drop a video onto Home. In **Focus**, move the playhead to the cut you want and click **Split**. Press **Space** to watch the result. **Undo** takes you back one step.
+<p align="center">
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/latest/download/CoCut.exe"><img src="images/download.svg" alt="Download CoCut for Windows" width="248"></a><br>
+  <sub>Windows x64 &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
+</p>
 
-Choose **Find tools** and type what you want to do. Try *subtitles* for captions, *speed* to stretch a clip, or *voiceover* to create narration. You can switch back to **Editing** or your custom layout from the workspace picker.
+![North Atlantic open in CoCut, with four coastal shots and a music track on the timeline](images/focus.png)
 
-![The Focus workspace with media at left, preview at right, and the timeline below](images/focus.png)
+## Make your first cut
 
-- **Cut the scene.** Arrange clips across tracks, trim the pauses, and preview the sequence.
-- **Shape the sound.** Balance dialogue, music, and effects while you watch the edit.
-- **Finish the picture.** Match colors between shots, add titles and captions, then export your video.
+Open **CoCut.exe** and drop a video onto the Home screen. To try a finished timeline first, choose **Learn → Open demo**.
+
+Move the playhead to the frame you want and click **Split**. Press **Space** to play through the cut. When you're ready to save a video, choose **Export**.
+
+## Edit with a friend
+
+You can trim a shot while your friend adjusts the music. You both see the changes as they happen. **Undo** reverses only your own edits.
+
+Use the same version of CoCut on both PCs.
+
+1. **Send an invite.** Save the project and open **Share**. Choose **can edit** or **can only watch**, then select **Create & copy link**.
+2. **Join the project.** On the other PC, open **Share → Receive**, paste the link and select **Join project**.
+
+![The Share window in CoCut, showing the choice between editing and watching](images/sharing.png)
+
+Keep the link private. Anyone with it can join while you're sharing. **Stop & revoke link** retires it permanently.
+
+## Quick answers
 
 <details>
-<summary>Find a project or try the demo</summary>
+<summary><strong>Can we reconnect without a new link?</strong></summary>
 
-**Projects** lets you search by name or folder. Pin a project to keep it handy after a restart. **Learn** has four short guides and a practice timeline.
+Yes. When you first connect, the host selects **Remember this project on this PC** and the guest selects **Remember this invite on this PC**. At the end of the session, save your work and choose **Pause sharing**.
 
-![Learn with a demo timeline and quick guides](images/home.png)
-
-Start with **Smooth (1/8)** below the preview. Pause the video to see fine detail. You can choose a sharper setting in the same menu. Export quality stays the same.
+Next time, the host opens the saved project and selects **Share → Resume sharing**. The guest selects **Share → Receive → Reconnect**.
 
 </details>
 
-## Edit together
+<details>
+<summary><strong>Where are the demo and editing guides?</strong></summary>
 
-Both editors need **the same version of CoCut**. Save **CoCut.exe** in a folder you can write to and open it. No installer is needed.
+Select **Learn** on the left of Home. While editing, use **Find tools** to search for a task such as adding subtitles or recording a voiceover.
 
-1. **Host** — Save the project. Click **Share**, choose **can edit** or **can only watch**, and select **Remember this project on this PC**. Click **Create & copy link** and send the link privately.
-2. **Guest** — Save your work. Click **Share → Receive**, paste the full invite, select **Remember this invite on this PC**, and click **Join project**.
-3. **Finish for the day** — Save your edits. The host can select **Pause sharing** and close CoCut.
+![The Learn screen with the demo and four short guides](images/home.png)
 
-### Pick up where you left off
+</details>
 
-The host opens the same saved project, chooses who can edit, then clicks **Share → Resume sharing**. The guest chooses **Share → Receive → Reconnect**. Keep both computers online during the session.
+<details>
+<summary><strong>How do I make playback smoother?</strong></summary>
 
-Anyone with the link can join while the project is being shared. Choose **Stop & revoke link** to retire it permanently.
+Choose **Smooth (1/8)** below the preview. This only changes playback quality. Your export keeps its original resolution.
 
-## Connect an AI agent
+</details>
 
-Open a project and choose **Agents** in the top toolbar. Enable **Let AI agents use this window** only for trusted agents, then select **OK**. Reopen **Agents** and choose **Copy read-only config** to inspect a project or **Copy editor config** to allow changes. Add the entry to your agent's MCP settings and reconnect.
+<details>
+<summary><strong>How do I connect an AI agent?</strong></summary>
 
-For manual setup, choose **stdio** and use the full path to **CoCut.exe** as the command. Enter **mcp** as the first argument. Add **--read-only** as a separate argument to limit this connection to inspection. Ask the agent to run **project_inspect** and confirm the project name before making edits.
+Open **Agents** in the editor, enable **Let AI agents use this window** and click **OK**. Reopen **Agents** and choose **Copy editor config** to allow edits or **Copy read-only config** for inspection. Add the entry to your agent's MCP settings and reconnect.
 
-If the agent runs elsewhere, it needs an authorized way to run that command on the editor PC under the same Windows account. For an existing SSH connection, choose **ssh** as the command and pass **-T**, your configured host, the remote CoCut path, **mcp** and **--read-only** as separate arguments. Keep the control port private. It doesn't accept HTTP requests.
+For manual setup, choose **stdio**, use the full path to **CoCut.exe** as the command and pass **mcp** as the argument. Add **--read-only** to restrict access to inspection.
 
-## Stay up to date
+A remote agent needs permission to run the command on the editor PC under the same Windows account. With an existing SSH connection, use **ssh** with **-T**, the host name, the remote app path and **mcp** as separate arguments. Keep the local control port private.
 
-CoCut checks at launch and hourly. Select **Updates** at the bottom left of Home. You can also use **Help → About CoCut → Check for updates**. Save and close your project, finish any exports and disconnect agents using the same executable before restarting.
+</details>
+
+<details>
+<summary><strong>How do I update CoCut?</strong></summary>
+
+CoCut checks when it opens and every hour after that. Save and close your project, finish any exports and disconnect agents using the app. Choose **Home → Updates → Update & restart**.
+
+</details>
+
+---
 
 [Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
