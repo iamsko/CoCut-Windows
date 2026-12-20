@@ -6,7 +6,19 @@
 Built to run effortlessly on everyday laptops, link every discipline without rendering in between, and collaborate in real time.</p>
 
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut-1.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 15 Mods (.zip)" width="280" height="56" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
+</p>
+<p>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
+</p>
+<sub>1-click Windows x64 downloads are live &nbsp;·&nbsp; Linux x64 uploading now... &nbsp;·&nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+
+<p>
+  <a href="#download"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp;
   <a href="#unified-morphing-studio">Unified Studio</a> &nbsp;·&nbsp;
   <a href="#engineered-for-everyday-hardware">Performance</a> &nbsp;·&nbsp;
   <a href="#studios--modular-add-ons">Studios</a> &nbsp;·&nbsp;
@@ -25,6 +37,18 @@ Built to run effortlessly on everyday laptops, link every discipline without ren
 ## Download
 
 CoCut 1.0 ships as a modular native binary suite with optional standalone studio mods and automatic checksum verification. No account or subscription is required to create locally.
+
+<p align="center">
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut-1.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 15 Mods (.zip)" width="280" height="56" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
+</p>
+<p align="center"><sub>Windows x64 direct downloads live &nbsp;·&nbsp; Linux x64 uploading now...</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
