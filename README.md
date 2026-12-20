@@ -1,83 +1,150 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/cocut-dark.svg">
-    <img alt="CoCut" src="images/cocut.svg" width="214">
-  </picture>
+<div align="center">
+
+<h1>CoCut 1.0</h1>
+
+<p><strong>One calm studio for film, motion, design, photography, sound, 3D, and print.</strong><br/>
+Built to run effortlessly on everyday laptops, link every discipline without rendering in between, and collaborate in real time.</p>
+
+<p>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/tag/v1.0.0"><strong>Download v1.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#unified-morphing-studio">Unified Studio</a> &nbsp;·&nbsp;
+  <a href="#engineered-for-everyday-hardware">Performance</a> &nbsp;·&nbsp;
+  <a href="#studios--modular-add-ons">Studios</a> &nbsp;·&nbsp;
+  <a href="#craft-features">Craft</a> &nbsp;·&nbsp;
+  <a href="#live-collaboration--ai-agents">Collab &amp; AI</a>
 </p>
 
-<p align="center">Edit video on your own or work on the same timeline with a friend in real time.</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/latest/download/CoCut.exe"><img src="images/download.svg" alt="Download CoCut for Windows" width="248"></a><br>
-  <sub>Windows x64 &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/latest">Release notes</a></sub>
-</p>
+<img src="images/cocut-1.0-unified-studio.jpg" alt="CoCut 1.0 Unified Morphing Studio showing Canvas, Timeline, and Nodes in one calm workspace" width="100%" />
 
-![North Atlantic open in CoCut, with four coastal shots and a music track on the timeline](images/focus.png)
+</div>
 
-## Make your first cut
+<br/>
 
-Open **CoCut.exe** and drop a video onto the Home screen. To try a finished timeline first, choose **Learn → Open demo**.
+## Download
 
-Move the playhead to the frame you want and click **Split**. Press **Space** to play through the cut. When you're ready to save a video, choose **Export**.
+CoCut 1.0 ships as a modular native binary suite with optional standalone studio mods and automatic checksum verification. No account or subscription is required to create locally.
 
-## Edit with a friend
+| Platform | Architecture | Package | Status | Checksums |
+| :--- | :--- | :--- | :--- | :--- |
+| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut.exe) | Available | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 15 Mods) | [`CoCut-1.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/CoCut-1.0.0-Modular-Suite-windows-x64.zip) | Available | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/SHA256SUMS.txt) |
+| **Linux (Full Suite)** | x64 (Wayland &amp; X11) | `CoCut-1.0.0-Modular-Suite-linux-x64.tar.gz` | Cloud build ready | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.0.0/SHA256SUMS.txt) |
+| **macOS** | Apple Silicon (arm64) | `CoCut-1.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
 
-You can trim a shot while your friend adjusts the music. You both see the changes as they happen. **Undo** reverses only your own edits.
+<sub>Each release includes the core launcher plus modular studio add-ons inside <code>mods/</code>, verified against <code>SHA256SUMS.txt</code>.</sub>
 
-Use the same version of CoCut on both PCs.
+<br/>
 
-1. **Send an invite.** Save the project and open **Share**. Choose **can edit** or **can only watch**, then select **Create & copy link**.
-2. **Join the project.** On the other PC, open **Share → Receive**, paste the link and select **Join project**.
+## Unified Morphing Studio
 
-![The Share window in CoCut, showing the choice between editing and watching](images/sharing.png)
+Most creative suites force you to juggle half a dozen heavy apps and bounce intermediate files between them. CoCut 1.0 brings everything into **one quiet, morphing workspace** where the interface smoothly adapts to what you are making.
 
-Keep the link private. Anyone with it can join while you're sharing. **Stop & revoke link** retires it permanently.
+- **One project, zero bounce steps.** Edit a logo, grade a RAW frame, sculpt a 3D centerpiece, synthesize a sound effect, and watch it update live on your film timeline.
+- **Calm, focused views.** Switch fluidly between **Canvas**, **Timeline**, and **Nodes**—or open any specialized studio in the same window with `Ctrl+K` / `Cmd+K`.
+- **Shared Brand Kit.** Colors, typography, reusable assets, and reference pins stay synchronized across every studio automatically.
+- **Crash Shield &amp; Instant Recovery.** Continuous snapshot journals protect your work without stalling playback.
 
-## Quick answers
+<br/>
 
-<details>
-<summary><strong>Can we reconnect without a new link?</strong></summary>
+<img src="images/cocut-1.0-home-launcher.jpg" alt="CoCut 1.0 Home and Studio Launcher with quick search, studio cards, Mod Store, and recent projects" width="100%" />
 
-Yes. When you first connect, the host selects **Remember this project on this PC** and the guest selects **Remember this invite on this PC**. At the end of the session, save your work and choose **Pause sharing**.
+<br/>
 
-Next time, the host opens the saved project and selects **Share → Resume sharing**. The guest selects **Share → Receive → Reconnect**.
+## Engineered for Everyday Hardware
 
-</details>
+Pro creative software should not demand a workstation tower. CoCut 1.0 is built around a **low-memory tile engine targeting under 300 MB active canvas memory** on everyday laptops.
 
-<details>
-<summary><strong>Where are the demo and editing guides?</strong></summary>
+- **Tiled Streaming Canvas** keeps only visible tiles resident in memory, letting thin-and-light laptops scrub 4K timelines and layered posters smoothly.
+- **Automatic Adaptive Proxies** drop heavy shots to fast-scrubbing preview quality during editing and switch seamlessly back to full quality on export.
+- **Hardware Acceleration Detection** automatically chooses the fastest available graphics path and gracefully falls back when running on integrated graphics or battery power.
+- **Optional Cloud GPU Burst** offloads heavy renders, batch exports, or demanding frames when you want extra headroom—then hands the finished result straight back into your project.
+- **Project Health Check &amp; Delta Updates** keep caches lean, media links intact, and modular add-ons updated in small incremental patches.
 
-Select **Learn** on the left of Home. While editing, use **Find tools** to search for a task such as adding subtitles or recording a voiceover.
+<br/>
 
-![The Learn screen with the demo and four short guides](images/home.png)
+## Studios &amp; Modular Add-Ons
 
-</details>
+Start with the lightweight core and enable only the studios you need—either built in or installed on demand from the integrated **Mod Store**.
 
-<details>
-<summary><strong>How do I make playback smoother?</strong></summary>
+### Core Creative Studios
 
-Choose **Smooth (1/8)** below the preview. This only changes playback quality. Your export keeps its original resolution.
+| Studio | What You Can Make |
+| :--- | :--- |
+| **Video &amp; Edit** | Multi-track timeline editing, beat-sync auto-cuts, word-level kinetic captions, smart auto-reframe (16:9 / 9:16 / 1:1 / 4:5), broadcast loudness mastering, silence removal, multi-cam audio sync, adjustment layers, real-time scopes, shot matching, and screen-recording polish. |
+| **Motion &amp; 3D** | Keyframe compositing, beveled 3D extruded titles, particle simulations, planar corner-pin tracking, puppet mesh rigging, optical halation &amp; lens flares, audio-reactive drivers, chroma keying, glitch/CRT stylizers, and smooth shape morphing. |
+| **Photo &amp; Design** | Non-destructive layered editing, 3D surface &amp; device mockups, one-click subject cutouts with hair refinement, frequency separation, content-aware healing, layer styles, liquify mesh warp, perspective plane painting, procedural materials, gradient maps, and accessibility contrast audits. |
+| **Vector &amp; Illustration** | Precision paths and artboards, Live Shape Builder, 3D inflate/extrude/revolve, mesh &amp; freeform gradients, radial symmetry patterns, envelope warps, color harmony recoloring, responsive auto-layout frames, master components &amp; variants, halftones/engraving, and isometric grids. |
+| **Develop &amp; RAW** | Non-destructive film emulation stocks, composable linear/radial/luma/color masks, 3-way color grading wheels, optical lens correction &amp; dehaze, 3D LUT import/export, rapid culling &amp; batch sync, wavelet denoise, skin-tone protection, atmospheric relighting, and gallery framing. |
 
-</details>
+<br/>
 
-<details>
-<summary><strong>How do I connect an AI agent?</strong></summary>
+<img src="images/cocut-1.0-still-canvas.jpg" alt="CoCut 1.0 Vector and Still Canvas featuring the Ctrl+K Command Palette, Live Shape Builder, Auto-Layout, and Brand Kit Swatches" width="100%" />
 
-Open **Agents** in the editor, enable **Let AI agents use this window** and click **OK**. Reopen **Agents** and choose **Copy editor config** to allow edits or **Copy read-only config** for inspection. Add the entry to your agent's MCP settings and reconnect.
+<br/>
 
-For manual setup, choose **stdio**, use the full path to **CoCut.exe** as the command and pass **mcp** as the argument. Add **--read-only** to restrict access to inspection.
+### Specialized Studios &amp; Creator Side-Mods
 
-A remote agent needs permission to run the command on the editor PC under the same Windows account. With an existing SSH connection, use **ssh** with **-T**, the host name, the remote app path and **mcp** as separate arguments. Keep the local control port private.
+| Studio / Mod | Purpose |
+| :--- | :--- |
+| **SoundForge** | Physical-modeling foley synthesis, 24 cinema sound recipes, 16-layer SFX composer, step-sequencer &amp; synth, spatial Doppler panning, and direct timeline export. |
+| **Studio 3D** | Subdivision surface modeling, clay sculpting with symmetry, studio lighting &amp; skyboxes, volumetric depth fog, PBR materials, multi-pass rendering (Beauty / Depth / Normal), and turntable animation. |
+| **Animate 2D** | Hand-drawn cel flipbook with onion-skinning, hierarchical bone rigging, inverse kinematics, skinned cutout meshes, and automatic voiceover lip-sync. |
+| **Layout &amp; Deck** | Multi-page print publications, master pages, linked multi-column text flow, print preflight checks, presentation slides with Magic Move transitions, and narrated video timeline plans. |
+| **NodeLab** | Visual procedural shader &amp; texture graph with 39 node types, live 2D/3D PBR material previews, smart caching, and one-click publishing directly into the live mods library. |
+| **Storyboard** | Infinite quadtree-indexed pre-production board built for 10,000+ shot cards, plain-text screenplay import with runtime estimation, moodboards, and direct timeline blueprint export. |
+| **Whiteboard Pro** | Fast infinite diagramming and visual thinking canvas with smart connectors, sticky notes, freehand sketching, frames, and live presentation mode. |
+| **TypeForge** | Custom typeface crafting studio with glyph contour editing, kerning pairs, metrics preview, and real installable desktop font export. |
+| **Cartography** | Interactive map design, route animation, elevation contours, pin styling, and broadcast-ready travel graphic export. |
+| **AssetVault** | Unified cross-project library for organizing swatches, presets, audio cues, 3D materials, fonts, and tagged visual references with instant search. |
+| **CreatorPack (8-in-1)** | Focused utility studios for rapid thumbnail design, social resize packs, QR &amp; badge makers, subtitle styling, waveform visualizers, carousel slicing, brand sheet generation, and metadata templates. |
 
-</details>
+<br/>
 
-<details>
-<summary><strong>How do I update CoCut?</strong></summary>
+<img src="images/cocut-1.0-nodelab.jpg" alt="CoCut 1.0 NodeLab visual shader and texture graph with Voronoi noise, FBM warp, live 3D sphere PBR preview, and one-click Publish as Live Mod" width="100%" />
 
-CoCut checks when it opens and every hour after that. Save and close your project, finish any exports and disconnect agents using the app. Choose **Home → Updates → Update & restart**.
+<br/>
 
-</details>
+## Craft Features
 
----
+Small, obsessive details that make hours of creative work feel tactile, legible, and calm:
 
-[Report an issue](https://github.com/iamsko/CoCut-Windows/issues/new) · [All releases](https://github.com/iamsko/CoCut-Windows/releases)
+- **Cinema Camera &amp; Lighting Desk** — Compose 3D perspective shots, key/fill/rim studio lights, focal lengths, depth-of-field, and volumetric mood directly over your scenes with live viewport feedback.
+- **Tactile UI Sound Design** — Subtle, optional acoustic clicks, snap ticks, detent scrubs, and completion chimes give editing controls a physical instrument feel.
+- **Creation Timelapse** — Automatically capture your project's evolution into a clean, shareable process replay without slowing down your session.
+- **Before / After Wipe** — Compare grades, retouches, denoise passes, and shader tweaks instantaneously with a silky draggable split curtain.
+- **Visual DNA Cloner** — Extract the mood, palette, contrast curve, and tonal balance of a reference frame and transfer it non-destructively across shots and designs.
+- **Multiverse Branching** — Fork creative directions safely inside the same project file, compare alternate cuts or palettes side by side, and merge the winner cleanly.
+- **Macro Automator** — Record repeatable multi-step studio actions once and replay them across batches of clips, photos, or exports.
+- **Live Mod Store &amp; Custom FX** — Drop custom shader effects or preset recipes into your `mods/` folder for zero-restart hot reloading.
+
+<br/>
+
+## Live Collaboration &amp; AI Agents
+
+### Live Collab, Voice &amp; Client Review
+
+- **Real-Time Co-Editing** brings multiple editors into the same project with presence avatars, live cursors, and conflict-free edit syncing.
+- **Built-In Voice** keeps teams talking inside the workspace without switching windows or sharing screens.
+- **Client Review Links** collect frame-accurate timecode notes, approval pins, and side-by-side revision rounds directly back onto your timeline.
+
+### AI Agent MCP Server
+
+CoCut 1.0 includes a built-in **local AI Agent Server** designed for instant discovery and safe, undoable automation:
+
+- Connect your favorite AI assistant to **inspect projects, discover every studio and power tool instantly, run multi-step edits, manage mods, or render preview frames**.
+- Works both **live inside your open window** (clicking panels, scrubbing, verifying visual screenshots) and **headlessly** for batch workflows.
+- Every automated edit lands cleanly in Undo History, and agent access stays strictly under your control in **Settings &gt; AI Integrations**.
+
+<br/>
+
+## Philosophy
+
+CoCut 1.0 is built on a simple belief: powerful creative tools should feel **quiet, fast, and respectful of your hardware and your attention**. No bloated splash screens, no forced cloud lock-in, no rendering bottlenecks between disciplines—just a crisp instrument built for people who make things.
+
+<br/>
+
+<div align="center">
+  <sub>CoCut 1.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows &amp; Linux (macOS Apple Silicon Cloud Build Ready)</sub>
+</div>
