@@ -8,14 +8,14 @@
 <p>
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-1.2.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p>
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub>Windows x64 v1.3.0 is live now (Linux x64 v1.3.0 uploading — button stays on v1.2.0 until ready) &nbsp;·&nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+<sub>v1.3.0 1-click Windows x64 &amp; stripped Linux x64 downloads are live &nbsp;·&nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
 
 <p>
   <a href="#download"><strong>Download v1.3.0</strong></a> &nbsp;·&nbsp;
@@ -42,21 +42,21 @@ CoCut 1.3 ships as a modular native binary suite with **17 optional standalone s
 <p align="center">
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-1.2.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub>Windows x64 v1.3.0 live &nbsp;·&nbsp; Linux x64 v1.2.0 live (v1.3.0 uploading)</sub></p>
+<p align="center"><sub>Windows x64 &amp; stripped Linux x64 v1.3.0 direct downloads are live</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
 | **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-1.3.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-linux-x64) | v1.2.0 Live (v1.3.0 uploading) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/SHA256SUMS.txt) |
-| **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.2.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/CoCut-1.2.0-Modular-Suite-linux-x64.tar.gz) | v1.2.0 Live (v1.3.0 uploading) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.2.0/SHA256SUMS.txt) |
+| **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
+| **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon (arm64) | `CoCut-1.3.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
 
 <sub>Each release includes the core launcher, 17 modular studio add-ons inside <code>mods/</code>, and <code>Skills/CoCut-Director/SKILL.md</code>, verified against <code>SHA256SUMS.txt</code>.</sub>
@@ -203,5 +203,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 1.3.0 (Windows x64 Live · Linux x64 Uploading) &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 &amp; Linux x64 (macOS Apple Silicon Cloud Build Ready)</sub>
+  <sub>CoCut 1.3.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 &amp; Linux x64 (macOS Apple Silicon Cloud Build Ready)</sub>
 </div>
