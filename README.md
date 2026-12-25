@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>CoCut 2.0</h1>
+<h1>CoCut 3.0</h1>
 
 <p><strong>One calm studio for film, motion, design, photography, sound, 3D, documentary, projection, and print.</strong><br/>
-Quiet-Luxury Obsidian UI redesign, Multi-Studio Tabs &amp; draggable Split View across all 18 studios, Featherweight binary (<strong>533.6 MiB — 38.6% smaller</strong>), 5 new WGSL GPU shaders, real Windows/Linux GitHub auto-updater, &amp; MCP 4.0 X-Ray Ground-Truth Vision.</p>
+All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Expressions, 3D Camera &amp; Corner-Pin Compositor, Broadcast Scopes &amp; <code>.cube</code> LUT Baker, 9 WGSL GPU Shaders, MCP 5.0 AI Director, &amp; Featherweight binary (<strong>535.6 MiB — 38.3% smaller than 1.3</strong>).</p>
 
 <p>
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -11,21 +11,22 @@ Quiet-Luxury Obsidian UI redesign, Multi-Studio Tabs &amp; draggable Split View 
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v2.0.0)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v3.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub><strong>All Windows x64 <code>v2.0.0</code> downloads are LIVE</strong> (<code>CoCut.exe</code> 533.6 MiB · Full Suite 291.3 MiB · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt">v2.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Linux v1.3.0 available · CoCut v3.0.0 Windows building now</sub>
+<sub><strong>CoCut <code>v3.0.0</code> Standalone <code>CoCut.exe</code> is LIVE</strong> (535.6 MiB Featherweight · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt">v3.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Full Suite v3.0.0 building now (v2.0.0 linked until ready)</sub>
 
 <p>
-  <a href="#download"><strong>Download v2.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#download"><strong>Download v3.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-30">New in 3.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-20">New in 2.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-13">New in 1.3</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-12">New in 1.2</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-11">New in 1.1</a> &nbsp;·&nbsp;
   <a href="#unified-morphing-studio">Unified Studio</a> &nbsp;·&nbsp;
   <a href="#studios--modular-add-ons">18 Studios</a> &nbsp;·&nbsp;
-  <a href="#live-collaboration--ai-agents">MCP 4.0</a>
+  <a href="#live-collaboration--ai-agents">MCP 5.0</a>
 </p>
 
 <br/>
@@ -38,7 +39,7 @@ Quiet-Luxury Obsidian UI redesign, Multi-Studio Tabs &amp; draggable Split View 
 
 ## Download
 
-CoCut 2.0 ships as a modular native binary suite with **Featherweight builds** (**38.6% smaller**), **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 4.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
+CoCut 3.0 ships as a modular native binary suite with **Featherweight builds** (**38.3% smaller than 1.3**), **all 20 Hollywood Powers**, **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 5.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
 
 <p align="center">
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -46,21 +47,32 @@ CoCut 2.0 ships as a modular native binary suite with **Featherweight builds** (
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v2.0.0)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v3.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub><strong>All Windows x64 <code>v2.0.0</code> downloads are live now</strong> · Linux v1.3.0 available · CoCut v3.0.0 Windows building now</sub></p>
+<p align="center"><sub><strong>Windows Standalone <code>CoCut.exe v3.0.0</code> is live now</strong> · Full Suite v3.0.0 building now (v2.0.0 linked until ready)</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe) | **v2.0.0 Live** (533.6 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt) |
-| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-2.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip) | **v2.0.0 Live** (291.3 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt) |
+| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe) | **v3.0.0 Live** (535.6 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-2.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip) | v2.0.0 Live *(v3.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt) |
 | **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **macOS** | Apple Silicon (arm64) | `CoCut-2.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
+| **macOS** | Apple Silicon (arm64) | `CoCut-3.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
 
 <sub>Each release includes the core launcher, 17 modular studio add-ons inside <code>mods/</code>, and <code>Skills/CoCut-Director/SKILL.md</code>, verified against <code>SHA256SUMS.txt</code>.</sub>
+
+<br/>
+
+## What's New in 3.0
+
+- **All 20 Hollywood &amp; Viral Powers (`cocut-hollywood`)** — Chainable, undoable live timeline clip effects with zero premade templates: depth-aware 3D relighting (Kelvin `key`/`rim`), O(1) anamorphic lens flares &amp; halation, volumetric fog/god rays, true film stocks (Kodak 2383, CineStill 800T), Spider-Verse cel/halftone/ink stylizer, 2-level optical-flow Match Morph, behind-subject kinetic typography, clean-plate object removal, 3D camera solver, optical-flow slow-mo + denoise/deflicker/2×–4× upscale, 3D particles, mesh warp, sky relight, ACES Look DNA, mocap rigging, AI Cinematographer, 5-stem audio separation, and Studio Dialogue Rescue.
+- **Keyframe Curve Graph, Springs, Expressions &amp; Audio Link** — Exact Newton-Raphson cubic Bézier easing, damped spring physics, math expression engine (`wiggle`, `pulse`, `smoothstep`, `lerp`, trig/pow), and EMA-smoothed audio-stem modulation so any effect reacts live to `vocals`, `bass`, `drums`, `beat`, or `energy`.
+- **3D Perspective Compositor &amp; 8×8 DLT Corner-Pin** — Per-pixel Z-buffered 3D camera/layer compositing with floor cast shadows, depth-of-field, and exact homography planar screen pinning.
+- **Broadcast Scopes &amp; 3D `.cube` LUT Engine** — Live `64×32` Waveform &amp; RGB Parade, `64×64` BT.709 Vectorscope with `123°` skin-tone I-line, dynamic range in stops, DaVinci/Adobe `.cube` LUT import/export (6-tetrahedron interpolation), and 1-click baking of any effect chain into a `.cube` LUT.
+- **9 Native WGSL GPU Shaders &amp; 4-Tab Obsidian Studio Lab** — Adds `AnamorphicFlare`, `FilmStock2383`, `DepthBokeh`, and `SpiderverseStyle` GPU shaders (`OP 42..=45`) alongside the new 4-Tab **`FX`** Lab (`Powers &amp; Chain`, `Curves &amp; Audio`, `Scopes &amp; LUT`, `AI Variants`).
+- **MCP 5.0 AI Director (Same Lean `60` / `6` Token Ceiling)** — Temporal X-Ray audit (flicker, skin-tone drift, beat-cut alignment, audio masking) + `experiment_look_variants` comparing 4 competing looks (`Obsidian Noir`, `CineStill Neon`, `Kodak Golden`, `Clean Documentary`) via real broadcast scopes.
 
 <br/>
 
@@ -215,5 +227,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 2.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Full Suite Live (CoCut v3.0.0 Windows Building Now)</sub>
+  <sub>CoCut 3.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Standalone Live (Full Suite Building Now)</sub>
 </div>
