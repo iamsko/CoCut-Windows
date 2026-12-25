@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>CoCut 1.3</h1>
+<h1>CoCut 2.0</h1>
 
 <p><strong>One calm studio for film, motion, design, photography, sound, 3D, documentary, projection, and print.</strong><br/>
-18 live-linked studios, &lt;300 MB tile engine, MCP 4.0 X-Ray Ground-Truth Vision (~90% fewer image tokens), InstantRender 2s segment cache, and zero-render cross-studio workflows.</p>
+Quiet-Luxury Obsidian UI redesign, Multi-Studio Tabs &amp; draggable Split View across all 18 studios, Featherweight binary (<strong>533.6 MiB — 38.6% smaller</strong>), 5 new WGSL GPU shaders, real Windows/Linux GitHub auto-updater, &amp; MCP 4.0 X-Ray Ground-Truth Vision.</p>
 
 <p>
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -11,14 +11,15 @@
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v2.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub>v1.3.0 1-click Windows x64 &amp; stripped Linux x64 downloads are live &nbsp;·&nbsp; <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+<sub><strong>CoCut v2.0.0 Standalone <code>CoCut.exe</code> is LIVE</strong> (533.6 MiB Featherweight · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt">v2.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Full Suite &amp; Linux v2.0.0 building now (v1.3.0 linked until ready)</sub>
 
 <p>
-  <a href="#download"><strong>Download v1.3.0</strong></a> &nbsp;·&nbsp;
+  <a href="#download"><strong>Download v2.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-20">New in 2.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-13">New in 1.3</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-12">New in 1.2</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-11">New in 1.1</a> &nbsp;·&nbsp;
@@ -37,7 +38,7 @@
 
 ## Download
 
-CoCut 1.3 ships as a modular native binary suite with **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 4.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
+CoCut 2.0 ships as a modular native binary suite with **Featherweight builds** (**38.6% smaller**), **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 4.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
 
 <p align="center">
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -45,21 +46,32 @@ CoCut 1.3 ships as a modular native binary suite with **17 optional standalone s
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v2.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub>Windows x64 &amp; stripped Linux x64 v1.3.0 direct downloads are live</sub></p>
+<p align="center"><sub><strong>Windows Standalone <code>CoCut.exe v2.0.0</code> is live now</strong> · Full Suite &amp; Linux v2.0.0 building now (v1.3.0 linked to avoid 404s)</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut.exe) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-1.3.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | **v1.3.0 Live** | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **macOS** | Apple Silicon (arm64) | `CoCut-1.3.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
+| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut.exe) | **v2.0.0 Live** (533.6 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-1.3.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-windows-x64.zip) | v1.3.0 Live *(v2.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
+| **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | v1.3.0 Live *(v2.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
+| **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | v1.3.0 Live *(v2.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
+| **macOS** | Apple Silicon (arm64) | `CoCut-2.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
 
 <sub>Each release includes the core launcher, 17 modular studio add-ons inside <code>mods/</code>, and <code>Skills/CoCut-Director/SKILL.md</code>, verified against <code>SHA256SUMS.txt</code>.</sub>
+
+<br/>
+
+## What's New in 2.0
+
+- **Quiet-Luxury Obsidian UI/UX Redesign** — Clean 42 px 3-zone top bar (`Home · CoCut 2.0 · Saved` | live Open-Studio Tabs + searchable `+` All-18-Studios switcher + `Split` toggle | `Ctrl+K · MCP · Tools ▾ · Share · Export · Settings · Fullscreen`), calm obsidian hairline surfaces, and a scrollable Home Hub with zero laptop clipping.
+- **Fixed Multi-Studio Tabs &amp; Draggable Split View** — Open multiple studios simultaneously in live tabs, dock any two side by side with a smooth draggable 4 px divider (`EditorApp::ui_with_split_studios`), plus an interactive NodeLab drawer and real active-sequence Still Timeline drawer.
+- **Featherweight Native Binaries (−38.6% Smaller)** — Standalone `CoCut.exe` drops from **868.5 MiB (`v1.3.0`)** to **533.6 MiB (`v2.0.0`)** (**−335.0 MiB saved!**) using `[profile.featherweight]` (`opt-level = "z"`, stripped symbols, hot DSP/render crates kept at `opt-level = 3`).
+- **5 New Native WGSL GPU Shaders** — Hardware-accelerated `Halation`, `FilmGrain`, `Bloom`, `ChromaKey`, and `StudioRelight` compute shaders with `HwEncoderDispatchPlan` and non-blocking Colab GPU status probing.
+- **Real Cross-Platform GitHub Auto-Updater (Windows &amp; Linux)** — End-to-end updater with 2 GiB safety cap, `SHA256SUMS.txt` verification, Linux atomic rename + `chmod 0o755`, live sidebar update badge, and real delta checks.
+- **Motion Studio MCP Fixes** — Includes automatic `prop.get` property-group expansion via `layer.tree` (inspecting `transform` works in one call) and full native `FileExporter` wiring via `effectcraft_host::session()` (fixing `export is not available in this build`).
 
 <br/>
 
@@ -203,5 +215,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 1.3.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 &amp; Linux x64 (macOS Apple Silicon Cloud Build Ready)</sub>
+  <sub>CoCut 2.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Standalone Live (Full Suite &amp; Linux Building Now)</sub>
 </div>
