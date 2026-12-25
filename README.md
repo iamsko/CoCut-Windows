@@ -6,7 +6,7 @@
 All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Expressions, 3D Camera &amp; Corner-Pin Compositor, Broadcast Scopes &amp; <code>.cube</code> LUT Baker, 9 WGSL GPU Shaders, MCP 5.0 AI Director, &amp; Featherweight binary (<strong>535.6 MiB — 38.3% smaller than 1.3</strong>).</p>
 
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
@@ -15,7 +15,7 @@ All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Ex
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub><strong>CoCut <code>v3.0.0</code> Standalone <code>CoCut.exe</code> is LIVE</strong> (535.6 MiB Featherweight · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt">v3.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Full Suite v3.0.0 building now (v2.0.0 linked until ready)</sub>
+<sub><strong>All Windows x64 <code>v3.0.0</code> downloads are LIVE</strong> (<code>CoCut.exe</code> 535.6 MiB · Full Suite 291.9 MiB · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt">v3.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Linux v1.3.0 available</sub>
 
 <p>
   <a href="#download"><strong>Download v3.0.0</strong></a> &nbsp;·&nbsp;
@@ -42,7 +42,7 @@ All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Ex
 CoCut 3.0 ships as a modular native binary suite with **Featherweight builds** (**38.3% smaller than 1.3**), **all 20 Hollywood Powers**, **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 5.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
 
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
@@ -51,12 +51,12 @@ CoCut 3.0 ships as a modular native binary suite with **Featherweight builds** (
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub><strong>Windows Standalone <code>CoCut.exe v3.0.0</code> is live now</strong> · Full Suite v3.0.0 building now (v2.0.0 linked until ready)</sub></p>
+<p align="center"><sub><strong>All Windows x64 <code>v3.0.0</code> downloads are live now</strong> · Linux v1.3.0 available</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
 | **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe) | **v3.0.0 Live** (535.6 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
-| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-2.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/CoCut-2.0.0-Modular-Suite-windows-x64.zip) | v2.0.0 Live *(v3.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v2.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-3.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip) | **v3.0.0 Live** (291.9 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
 | **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon (arm64) | `CoCut-3.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
@@ -227,5 +227,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 3.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Standalone Live (Full Suite Building Now)</sub>
+  <sub>CoCut 3.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Full Suite Live (20/20 Assets)</sub>
 </div>
