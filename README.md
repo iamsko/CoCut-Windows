@@ -6,7 +6,7 @@
 Human-Craft Motion Story Engine (anti-AI organic polish, 2.5D/3D camera &amp; portals, document highlighter, charts/maps/swarms, 2D physics), 5-Tab Story Motion Studio, Premiere-style Preferences, 13 WGSL GPU Shaders, Studio Export Preflight, &amp; AI Director 6.0 (<strong>546.8 MiB Featherweight</strong>).</p>
 
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut-4.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
@@ -15,7 +15,7 @@ Human-Craft Motion Story Engine (anti-AI organic polish, 2.5D/3D camera &amp; po
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub><strong>CoCut <code>v4.0.0</code> Standalone <code>CoCut.exe</code> is LIVE</strong> (546.8 MiB Featherweight · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt">v4.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Full Suite v4.0.0 building now (v3.0.0 linked until ready)</sub>
+<sub><strong>CoCut <code>v4.0.0</code> Full Suite (297.1 MiB, Core + 17 Mods) &amp; Standalone <code>CoCut.exe</code> (546.8 MiB) are LIVE</strong> · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt">v4.0.0 SHA256SUMS.txt</a></sub>
 
 <p>
   <a href="#download"><strong>Download v4.0.0</strong></a> &nbsp;·&nbsp;
@@ -43,7 +43,7 @@ Human-Craft Motion Story Engine (anti-AI organic polish, 2.5D/3D camera &amp; po
 CoCut 4.0 ships as a modular native binary suite with **Featherweight builds**, the **Human-Craft Motion Story Engine**, **5-Tab Story Motion Studio**, **Premiere-style Preferences**, **AI Director 6.0**, **17 optional standalone studio mods** (`mods/<slug>/`), and automatic checksum verification. No account or subscription is required to create locally.
 
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut-4.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
@@ -52,12 +52,12 @@ CoCut 4.0 ships as a modular native binary suite with **Featherweight builds**, 
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub><strong>Windows Standalone <code>CoCut.exe v4.0.0</code> is live now</strong> · Full Suite v4.0.0 building now (v3.0.0 linked until ready)</sub></p>
+<p align="center"><sub><strong>Windows x64 <code>v4.0.0</code> Full Suite (297.1 MiB) &amp; Standalone <code>CoCut.exe</code> (546.8 MiB) are live now</strong> · Verified against <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a></sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
 | **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut.exe) | **v4.0.0 Live** (546.8 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt) |
-| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-3.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip) | v3.0.0 Live *(v4.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-4.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut-4.0.0-Modular-Suite-windows-x64.zip) | **v4.0.0 Live** (297.1 MiB, 17 Mods) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt) |
 | **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon (arm64) | `CoCut-4.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
@@ -238,5 +238,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 4.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Standalone Live (Full Suite Building Now)</sub>
+  <sub>CoCut 4.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Full Suite + 17 Mods Live (20/20 Assets)</sub>
 </div>
