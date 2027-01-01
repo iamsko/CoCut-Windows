@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>CoCut 3.0</h1>
+<h1>CoCut 4.0</h1>
 
 <p><strong>One calm studio for film, motion, design, photography, sound, 3D, documentary, projection, and print.</strong><br/>
-All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Expressions, 3D Camera &amp; Corner-Pin Compositor, Broadcast Scopes &amp; <code>.cube</code> LUT Baker, 9 WGSL GPU Shaders, MCP 5.0 AI Director, &amp; Featherweight binary (<strong>535.6 MiB — 38.3% smaller than 1.3</strong>).</p>
+Human-Craft Motion Story Engine (anti-AI organic polish, 2.5D/3D camera &amp; portals, document highlighter, charts/maps/swarms, 2D physics), 5-Tab Story Motion Studio, Premiere-style Preferences, 13 WGSL GPU Shaders, Studio Export Preflight, &amp; AI Director 6.0 (<strong>546.8 MiB Featherweight</strong>).</p>
 
 <p>
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -11,14 +11,15 @@ All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Ex
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p>
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v3.0.0)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v4.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<sub><strong>All Windows x64 <code>v3.0.0</code> downloads are LIVE</strong> (<code>CoCut.exe</code> 535.6 MiB · Full Suite 291.9 MiB · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt">v3.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Linux v1.3.0 available</sub>
+<sub><strong>CoCut <code>v4.0.0</code> Standalone <code>CoCut.exe</code> is LIVE</strong> (546.8 MiB Featherweight · <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt">v4.0.0 SHA256SUMS.txt</a>) &nbsp;·&nbsp; Full Suite v4.0.0 building now (v3.0.0 linked until ready)</sub>
 
 <p>
-  <a href="#download"><strong>Download v3.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#download"><strong>Download v4.0.0</strong></a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-40">New in 4.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-30">New in 3.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-20">New in 2.0</a> &nbsp;·&nbsp;
   <a href="#whats-new-in-13">New in 1.3</a> &nbsp;·&nbsp;
@@ -26,7 +27,7 @@ All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Ex
   <a href="#whats-new-in-11">New in 1.1</a> &nbsp;·&nbsp;
   <a href="#unified-morphing-studio">Unified Studio</a> &nbsp;·&nbsp;
   <a href="#studios--modular-add-ons">18 Studios</a> &nbsp;·&nbsp;
-  <a href="#live-collaboration--ai-agents">MCP 5.0</a>
+  <a href="#live-collaboration--ai-agents">AI Director 6.0</a>
 </p>
 
 <br/>
@@ -39,7 +40,7 @@ All 20 Hollywood &amp; Viral Powers, Keyframe Curves / Springs / Audio-Linked Ex
 
 ## Download
 
-CoCut 3.0 ships as a modular native binary suite with **Featherweight builds** (**38.3% smaller than 1.3**), **all 20 Hollywood Powers**, **17 optional standalone studio mods** (`mods/<slug>/`), the `Skills/CoCut-Director/SKILL.md` MCP 5.0 agent pack, and automatic checksum verification. No account or subscription is required to create locally.
+CoCut 4.0 ships as a modular native binary suite with **Featherweight builds**, the **Human-Craft Motion Story Engine**, **5-Tab Story Motion Studio**, **Premiere-style Preferences**, **AI Director 6.0**, **17 optional standalone studio mods** (`mods/<slug>/`), and automatic checksum verification. No account or subscription is required to create locally.
 
 <p align="center">
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip"><img src="images/btn-download-windows.svg" alt="Download for Windows — x64 Full Suite + 17 Mods (.zip)" width="280" height="56" /></a>
@@ -47,21 +48,31 @@ CoCut 3.0 ships as a modular native binary suite with **Featherweight builds** (
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz"><img src="images/btn-download-linux.svg" alt="Download for Linux — x64 Wayland &amp; X11 Suite (.tar.gz)" width="280" height="56" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v3.0.0)" width="230" height="40" /></a>
+  <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut.exe"><img src="images/btn-windows-standalone.svg" alt="Windows Standalone (CoCut.exe v4.0.0)" width="230" height="40" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64"><img src="images/btn-linux-standalone.svg" alt="Linux Standalone (CoCut-linux-x64)" width="230" height="40" /></a>
 </p>
-<p align="center"><sub><strong>All Windows x64 <code>v3.0.0</code> downloads are live now</strong> · Linux v1.3.0 available</sub></p>
+<p align="center"><sub><strong>Windows Standalone <code>CoCut.exe v4.0.0</code> is live now</strong> · Full Suite v4.0.0 building now (v3.0.0 linked until ready)</sub></p>
 
 | Platform | Architecture | Package | Status | Checksums |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut.exe) | **v3.0.0 Live** (535.6 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
-| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-3.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip) | **v3.0.0 Live** (291.9 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
+| **Windows (Standalone)** | x64 (Windows 10 / 11) | [`CoCut.exe`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/CoCut.exe) | **v4.0.0 Live** (546.8 MiB Featherweight) | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v4.0.0/SHA256SUMS.txt) |
+| **Windows (Full Suite)** | x64 (Core + 17 Mods) | [`CoCut-3.0.0-Modular-Suite-windows-x64.zip`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/CoCut-3.0.0-Modular-Suite-windows-x64.zip) | v3.0.0 Live *(v4.0.0 building now)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v3.0.0/SHA256SUMS.txt) |
 | **Linux (Standalone)** | x64 (Wayland &amp; X11, stripped) | [`CoCut-linux-x64`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-linux-x64) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
 | **Linux (Full Suite)** | x64 (Core + 17 Mods, stripped) | [`CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/CoCut-1.3.0-Modular-Suite-linux-x64.tar.gz) | v1.3.0 Live *(on demand)* | [`SHA256SUMS.txt`](https://github.com/iamsko/CoCut-Windows/releases/download/v1.3.0/SHA256SUMS.txt) |
-| **macOS** | Apple Silicon (arm64) | `CoCut-3.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
+| **macOS** | Apple Silicon (arm64) | `CoCut-4.0.0-macos-arm64.tar.gz` | Cloud build ready | `SHA256SUMS.txt` |
 
 <sub>Each release includes the core launcher, 17 modular studio add-ons inside <code>mods/</code>, and <code>Skills/CoCut-Director/SKILL.md</code>, verified against <code>SHA256SUMS.txt</code>.</sub>
+
+<br/>
+
+## What's New in 4.0
+
+- **Human-Craft Motion Story Engine (6 New Modules)** — Built specifically so videos look **human-made, never AI-slop**: editorial Bézier/spring curves, micro-staggered entrances, 180° shutter motion blur, organic midtone-weighted film grain &amp; woven paper texture, soft penumbra contact shadows, 2.5D/3D Story Camera with handheld drift &amp; volumetric spotlight cones, seamless portal transitions, per-character kinetic typography, tilted document highlighter with background dimming, `Trim Paths` callouts, frosted liquid-glass refraction panels, spring-animated charts/route maps/5,000-dot morphing swarms, sagging crimson-string detective boards, sketchbook/blueprint draw-on reveals, 2D physics playground (rigid stacks, catenary strings, follow-through chains, glass shatter), voiceover-to-beat storyboards, 3-layer depth pop-out, X-ray cutaway slicer, and silhouette puppets with lip-sync.
+- **5-Tab Obsidian Story Motion Studio (`ST` Rail Button)** — Dedicated `Story Beats`, `Camera &amp; 3D`, `Editorial &amp; Docs`, `Data &amp; Physics`, and `Anti-AI Polish` tabs with live Human-Craft gauge (`0–100`), 1-click Human-Craft Finish, and Colab GPU Burst toggle.
+- **Premiere-Style 15-Category Preferences &amp; 6 Workspace Presets** — Clean fixed left sidebar (`General`..`Updates`, `Cloud GPU Burst`, `AI Integrations`) with `Reset | Cancel | OK`, plus 1-click layouts (`Editing`, `Story &amp; Motion`, `Color`, `VFX`, `Photo &amp; Design`, `Vertical 9:16`).
+- **AI Director 6.0 (`mcp_v6`, Same Lean `60` / `6` Token Ceiling)** — New `human_craft_audit` detector catching oversaturated neon, flat plastic smoothness, clipped digital range, overprocessed skin, and robotic timing — plus `full_story_director_plan`, `auto_select_best_takes`, `12` new `story.*` commands, and `cocut://director6`.
+- **13 Native WGSL GPU Shaders &amp; Studio Export Preflight** — Adds `GlassRefract`, `PaperTexture`, `InkBlueprint`, and `SpotlightStage` (`OP 46..=49`), 4 studio presets (`Studio Master HQ (H.264)`, `YouTube 4K60 Master`, `Vertical 9:16 Social Safe (60fps)`, `Cinema ProRes 4444 Master`), and automatic `preflight_export_quality` warnings for low-res upscaling, blocky bitrates, loudness, and safe areas.
 
 <br/>
 
@@ -227,5 +238,5 @@ CoCut 1.0 is built on a simple belief: powerful creative tools should feel **qui
 <br/>
 
 <div align="center">
-  <sub>CoCut 3.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Full Suite Live (20/20 Assets)</sub>
+  <sub>CoCut 4.0.0 &nbsp;·&nbsp; Binary-Only Public Release &nbsp;·&nbsp; Windows x64 Standalone Live (Full Suite Building Now)</sub>
 </div>
